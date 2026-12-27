@@ -18,7 +18,7 @@
 
 ## What it does
 
-- Works with **YouTube Shorts, Instagram, TikTok, Pinterest and Facebook**.
+- Works with **YouTube Shorts, Instagram, TikTok, Pinterest, Facebook and X**.
 - Saves the **whole video** in the best resolution the site offers, or the **voice only** as MP3.
 - TikTok videos are saved **without the watermark**.
 - Asks you **where to save** every file.
