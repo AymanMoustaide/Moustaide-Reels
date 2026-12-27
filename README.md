@@ -31,12 +31,10 @@ A Mac with Apple silicon (M1 or newer) and macOS 14 or later. It doesn't run on 
 
 ## Install
 
-1. Install [Homebrew](https://brew.sh) if you don't have it, then run this in Terminal:
-   ```bash
-   brew install yt-dlp ffmpeg
-   ```
-2. [Download the app](https://github.com/AymanMoustaide/Moustaide-Reels/releases/latest/download/Moustaide-Reels.zip), unzip it, and move it to **Applications**.
-3. Open it. If macOS blocks it the first time, go to **System Settings → Privacy & Security** and click **Open Anyway**.
+1. [Download the app](https://github.com/AymanMoustaide/Moustaide-Reels/releases/latest/download/Moustaide-Reels.zip), unzip it, and move it to **Applications**.
+2. Open it. If macOS blocks it the first time, go to **System Settings → Privacy & Security** and click **Open Anyway**.
+
+Everything it needs is inside the app. The first launch takes a few extra seconds while it gets ready.
 
 ## Use
 
@@ -46,12 +44,10 @@ A Mac with Apple silicon (M1 or newer) and macOS 14 or later. It doesn't run on 
 
 ## If a site stops working
 
-Sites change often. Update the downloader, then try again:
-
-```bash
-brew upgrade yt-dlp
-```
+Sites change often. In the app, open **Settings** and click **Update** next to the downloader, then try again.
 
 ---
 
 Only save videos you own or have permission to use.
+
+Built with [yt-dlp](https://github.com/yt-dlp/yt-dlp) and unmodified [FFmpeg 9.1](https://ffmpeg.org) (LGPL 2.1), with [LAME](https://lame.sourceforge.io) and [dav1d](https://code.videolan.org/videolan/dav1d). Their licenses are inside the app.
