@@ -18,7 +18,7 @@
 
 ## What it does
 
-- Works with **YouTube Shorts, Instagram, TikTok, Pinterest, Facebook and X**.
+- Works with **YouTube Shorts, Instagram, TikTok, Pinterest, Facebook, X, Cosmos and Dribbble**.
 - Saves the **whole video** in the best resolution the site offers, or the **voice only** as MP3.
 - TikTok videos are saved **without the watermark**.
 - Asks you **where to save** every file.
@@ -38,7 +38,7 @@ Everything it needs is inside the app. The first launch takes a few extra second
 
 ## Use
 
-1. Copy the link of a reel and paste it.
+1. Copy the link of a reel and paste it. A Dribbble shot opens in a small window: click **Use this video**.
 2. Choose **Whole video** or **Voice only**.
 3. Pick a folder. Done.
 
