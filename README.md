@@ -22,7 +22,8 @@
 - Saves the **whole video** in the best resolution the site offers, or the **voice only** as MP3.
 - TikTok videos are saved **without the watermark**.
 - Asks you **where to save** every file.
-- Keeps a library you can filter by site, and drag straight into your timeline.
+- Has a **queue**: paste the next link while one is downloading.
+- Keeps a library you can filter by site, with the **original link** of every video, and drag straight into your timeline.
 - Converts 1440p and 4K videos so they open in Premiere Pro.
 
 ## What you need
